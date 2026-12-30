@@ -16,7 +16,7 @@ This library is composed of three main parts:
 # Instructions
 
 ## Installation Method
-*git clone <https://github.com/Sadeel948/libft.git>*
+*git clone <https://github.com/sadeel-yassin06/libft.git>*
 
 ## Compilation
 The library is compiled into ('libft.a') using 'cc' with the flags '-Wall -Wextra -Werror'.
